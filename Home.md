@@ -12,5 +12,5 @@ Idée de routes:
 * GET/products/{productId}
 * GET/customers/{customerId}/users
 * GET/customers/{customerId}/users/{userId}
-* POST/customers/users
+* POST/customers/{customerId}/users
 * DELETE/customers/users/{userId}
