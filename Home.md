@@ -13,4 +13,4 @@ Idée de routes:
 * GET/customers/{customerId}/users
 * GET/customers/{customerId}/users/{userId}
 * POST/customers/{customerId}/users
-* DELETE/customers/users/{userId}
+* DELETE/customers/{customerId}/users/{userId}
