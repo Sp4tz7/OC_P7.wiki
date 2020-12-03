@@ -8,9 +8,9 @@ reflections:
 
 Idée de routes:
 
-* GET/products
-* GET/products/{productId}
-* GET/customers/{customerId}/users
-* GET/customers/{customerId}/users/{userId}
-* POST/customers/{customerId}/users
-* DELETE/customers/{customerId}/users/{userId}
+* public - GET/products
+* public - GET/products/{productId}
+* private - GET/users
+* private - GET/users/{userId}
+* private - POST/users
+* private - DELETE/users/{userId}
