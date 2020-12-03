@@ -8,7 +8,7 @@ reflections:
 
 Idée de routes:
 
-https://bilemo.siker.ch/api/v1/...
+https://bilemo.siker.ch/api/V1/...
 * public - GET/docs
 * private - GET/products
 * private - GET/products/{productId}
