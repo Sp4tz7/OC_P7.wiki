@@ -8,8 +8,10 @@ reflections:
 
 Idée de routes:
 
-* public - GET/products
-* public - GET/products/{productId}
+https://bilemo.siker.ch/api/v1/...
+
+* private- GET/products
+* private- GET/products/{productId}
 * private - GET/users
 * private - GET/users/{userId}
 * private - POST/users
