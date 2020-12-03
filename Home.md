@@ -9,9 +9,9 @@ reflections:
 Idée de routes:
 
 https://bilemo.siker.ch/api/v1/...
-
-* private- GET/products
-* private- GET/products/{productId}
+* public - GET/docs
+* private - GET/products
+* private - GET/products/{productId}
 * private - GET/users
 * private - GET/users/{userId}
 * private - POST/users
