@@ -5,6 +5,8 @@ reflections:
 * Définir les endpoints public et privés
 * Créer une doc
 * Gérer les erreurs
+* Gérer le cache
+* Gérer les autorisations 
 
 Idée de routes:
 
